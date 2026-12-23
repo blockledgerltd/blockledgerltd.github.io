@@ -1,11 +1,17 @@
-<?xml version="1.0" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
- "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
-<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
- width="32.000000pt" height="32.000000pt" viewBox="0 0 32.000000 32.000000"
- preserveAspectRatio="xMidYMid meet">
-
-<g transform="translate(0.000000,32.000000) scale(0.100000,-0.100000)"
-fill="#000000" stroke="none">
-</g>
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 0.6.4 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+<path d="M0 0 C10.56 0 21.12 0 32 0 C32 10.56 32 21.12 32 32 C21.44 32 10.88 32 0 32 C0 21.44 0 10.88 0 0 Z " fill="#FFFBF6" transform="translate(0,0)"/>
+<path d="M0 0 C7.26 0.33 14.52 0.66 22 1 C22 2.32 22 3.64 22 5 C22.66 5 23.32 5 24 5 C24 3.68 24 2.36 24 1 C26.64 1 29.28 1 32 1 C32 5.95 32 10.9 32 16 C21.44 16 10.88 16 0 16 C0 10.72 0 5.44 0 0 Z " fill="#FFF5E8" transform="translate(0,16)"/>
+<path d="M0 0 C3.3 0 6.6 0 10 0 C10 1.98 10 3.96 10 6 C7.36 6 4.72 6 2 6 C2 7.32 2 8.64 2 10 C1.34 10 0.68 10 0 10 C0 8.68 0 7.36 0 6 C-0.89 6.02 -0.89 6.02 -1.8 6.03 C-4.49 6.07 -7.18 6.1 -9.88 6.12 C-11.28 6.15 -11.28 6.15 -12.71 6.18 C-13.61 6.18 -14.51 6.19 -15.43 6.2 C-16.26 6.21 -17.08 6.22 -17.94 6.23 C-20 6 -20 6 -22 4 C-15.07 4 -8.14 4 -1 4 C-0.67 2.68 -0.34 1.36 0 0 Z " fill="#FFEED9" transform="translate(22,11)"/>
+<path d="M0 0 C6.93 0 13.86 0 21 0 C21 1.32 21 2.64 21 4 C14.07 4 7.14 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF9309" transform="translate(0,28)"/>
+<path d="M0 0 C6.93 0 13.86 0 21 0 C21 1.32 21 2.64 21 4 C14.07 4 7.14 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF961E" transform="translate(3,22)"/>
+<path d="M0 0 C6.93 0 13.86 0 21 0 C21 1.32 21 2.64 21 4 C14.07 4 7.14 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF9313" transform="translate(1,17)"/>
+<path d="M0 0 C6.93 0 13.86 0 21 0 C21 1.32 21 2.64 21 4 C14.07 4 7.14 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF9312" transform="translate(0,11)"/>
+<path d="M0 0 C6.93 0 13.86 0 21 0 C21 1.32 21 2.64 21 4 C14.07 4 7.14 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF951A" transform="translate(11,6)"/>
+<path d="M0 0 C6.93 0 13.86 0 21 0 C21 1.32 21 2.64 21 4 C14.07 4 7.14 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF9309" transform="translate(11,0)"/>
+<path d="M0 0 C3.3 0 6.6 0 10 0 C10 1.32 10 2.64 10 4 C6.7 4 3.4 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF9510" transform="translate(22,28)"/>
+<path d="M0 0 C3.3 0 6.6 0 10 0 C10 1.32 10 2.64 10 4 C6.7 4 3.4 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF9618" transform="translate(22,11)"/>
+<path d="M0 0 C2.64 0 5.28 0 8 0 C8 1.32 8 2.64 8 4 C5.36 4 2.72 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF910E" transform="translate(24,17)"/>
+<path d="M0 0 C2.31 0 4.62 0 7 0 C7 1.32 7 2.64 7 4 C4.69 4 2.38 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FF961D" transform="translate(25,22)"/>
 </svg>
